@@ -1,6 +1,6 @@
-Pluto is an on-device debugging framework for Android applications. It supports adding debuggers as plugins like inspection of HTTP requests/responses, captures Crashes & ANRs, and manipulates application data, and so on.
+**Pluto** is an on-device debugging framework for Android applications. It supports adding debuggers as plugins like inspection of HTTP requests/responses, captures Crashes & ANRs, and manipulates application data, and so on.
 
-Pluto provides APIs and framework support to render UI and access information.
+**Pluto** provides APIs and framework support to render UI and access information.
 
 -----
 
