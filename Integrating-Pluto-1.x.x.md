@@ -1,6 +1,3 @@
-# Integrate Pluto (1.x.x) in your application
-
-
 ### Add Gradle Dependencies
 
 Pluto is distributed through [***mavenCentral***](https://search.maven.org/artifact/com.mocklets/pluto). To use it, you need to add the following Gradle dependency to your build.gradle file of you android app module.
