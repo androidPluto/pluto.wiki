@@ -21,6 +21,7 @@ class CustomPlugin(devIdentifier: String) : Plugin(devIdentifier) {
 }
 ```
 
+### Add plugin to Pluto
 Once the methods are implemented, add your plugin to Pluto.
 ```kotlin
 Pluto.Installer(this)
