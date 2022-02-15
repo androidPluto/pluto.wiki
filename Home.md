@@ -25,7 +25,7 @@ dependencies {
 Now to start using Pluto, intialize Pluto SDK from you application class by passing context to it.
 ```kotlin
 Pluto.Installer(this)
-  .addPlugin(DemoPlugin("demo_id"))
+  .addPlugin(DemoPlugin(PLUGIN_DEV_ID))
   .install()
 ```
 
