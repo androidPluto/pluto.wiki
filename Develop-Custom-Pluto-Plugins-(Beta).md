@@ -4,7 +4,15 @@ With the latest architecture, Pluto now allows developers to write their own plu
 
 
 ### Implement Plugin.kt
-To start developing a plugin, you have to override the `Plugin.kt` class and implement the abstract methods.
+To start developing a plugin, 
+add plugin dependency to your app module and sync your project
+```groovy
+dependencies {
+  implementation 'com.plutolib:pluto:2.0.0'
+}
+```
+
+then override the `Plugin.kt` class and implement the abstract methods.
 
 ```kotlin
 class CustomPlugin(devIdentifier: String) : Plugin(devIdentifier) {
