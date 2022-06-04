@@ -5,12 +5,15 @@ With the latest architecture, Pluto now allows developers to write their own plu
 
 ### Implement Plugin.kt
 To start developing a plugin, 
-add plugin dependency to your app module and sync your project
+add plugin dependency to your app module and sync your project. 
 ```groovy
 dependencies {
-  implementation 'com.plutolib:pluto:2.0.0'
+  implementation 'com.plutolib:pluto:LATEST_VERSION'
 }
 ```
+> See the [Releases page](https://github.com/plutolib/pluto/releases) for the latest version
+<br>
+
 
 then override the `Plugin.kt` class and implement the abstract methods.
 
