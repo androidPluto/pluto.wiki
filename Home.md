@@ -15,7 +15,7 @@ Pluto is distributed through [***mavenCentral***](https://search.maven.org/artif
 
 ```groovy
 dependencies {
-  debugImplementation 'com.plutolib:pluto:2.0.0'
+  debugImplementation 'com.plutolib:pluto:2.0.6'
 }
 ```
 
