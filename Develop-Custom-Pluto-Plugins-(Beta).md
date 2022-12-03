@@ -8,7 +8,7 @@ To start developing a plugin,
 add plugin dependency to your app module and sync your project. 
 ```groovy
 dependencies {
-  implementation 'com.plutolib:pluto:LATEST_VERSION'
+  implementation 'com.plutolib:plugin:LATEST_VERSION'
 }
 ```
 > See the [Releases page](https://github.com/plutolib/pluto/releases) for the latest version
